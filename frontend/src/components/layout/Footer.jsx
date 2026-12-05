@@ -2,6 +2,8 @@ import { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { Instagram, Facebook, Twitter } from 'lucide-react';
 import { settingsApi } from '../../utils/api';
+import { CITY_PAGES, CATEGORY_PAGES } from '../../seo/seoData';
+import { telHref, formatPhone, track } from '../../utils/track';
 import './Footer.css';
 
 export default function Footer() {
@@ -35,18 +37,24 @@ export default function Footer() {
           <div className="footer__col">
             <h4 className="footer__col-title">Quick Links</h4>
             <ul>
-              {['Home', 'About', 'Shop', 'Services', 'Gallery', 'Blog', 'Contact'].map((item) => (
-                <li key={item}><Link to={`/${item.toLowerCase() === 'home' ? '' : item.toLowerCase()}`}>{item}</Link></li>
+              {[
+                ['Home', '/'], ['Shop', '/shop'], ['Services', '/services'], ['Pricing', '/pricing'],
+                ['About', '/about'], ['Gallery', '/gallery'], ['Blog', '/blog'], ['FAQ', '/faq'], ['Contact', '/contact'],
+              ].map(([label, to]) => (
+                <li key={to}><Link to={to}>{label}</Link></li>
               ))}
             </ul>
           </div>
 
-          {/* Categories */}
+          {/* Delivery areas & categories */}
           <div className="footer__col">
-            <h4 className="footer__col-title">Categories</h4>
+            <h4 className="footer__col-title">Delivery Areas</h4>
             <ul>
-              {['Vodka', 'Whisky', 'Tequila', 'Rum', 'Brandy', 'Beers', 'Coolers', 'Convenience', 'All Products'].map((item) => (
-                <li key={item}><Link to="/shop">{item}</Link></li>
+              {CITY_PAGES.map(({ path, label }) => (
+                <li key={path}><Link to={path}>Alcohol delivery {label}</Link></li>
+              ))}
+              {CATEGORY_PAGES.map(({ path, label }) => (
+                <li key={path}><Link to={path}>{label}</Link></li>
               ))}
             </ul>
           </div>
@@ -55,9 +63,10 @@ export default function Footer() {
           <div className="footer__col">
             <h4 className="footer__col-title">Contact</h4>
             <ul className="footer__contact">
-              {phone && <li><span>Phone:</span> <a href={`tel:${phone}`}>{phone}</a></li>}
+              {phone && <li><span>Phone:</span> <a href={telHref(phone)} onClick={() => track('click_to_call', { location: 'footer' })}>{formatPhone(phone)}</a></li>}
               <li><span>Email:</span> <a href={`mailto:${email}`}>{email}</a></li>
               <li><span>Hours:</span> Open Anytime</li>
+              <li><span>Areas:</span> Mississauga, Oakville, Milton &amp; Etobicoke</li>
             </ul>
           </div>
         </div>

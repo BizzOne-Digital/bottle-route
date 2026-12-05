@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { ShoppingBag, ChevronRight, Shield, MapPin, Phone } from 'lucide-react';
 import { useOrderNowModal } from '../../context/OrderNowModalContext';
 import { settingsApi } from '../../utils/api';
+import { telHref, formatPhone, track } from '../../utils/track';
 import './Hero.css';
 
 export default function Hero() {
@@ -34,7 +35,7 @@ export default function Hero() {
 
           <p className="hero__sub">
             Premium alcohol & convenience delivered to your door.
-            19+ service in Mississauga, Oakville, Milton & Etobicoke.
+            $5.99 delivery in Mississauga, Oakville, Milton & Etobicoke. 19+ ID required at delivery.
           </p>
 
           <div className="hero__actions">
@@ -50,9 +51,9 @@ export default function Hero() {
           <div className="hero__trust">
             {phone && (
               <>
-                <a href={`tel:${phone}`} className="hero__trust-item hero__trust-item--phone">
+                <a href={telHref(phone)} onClick={() => track('click_to_call', { location: 'hero' })} className="hero__trust-item hero__trust-item--phone">
                   <Phone size={15} />
-                  <span>{phone}</span>
+                  <span>{formatPhone(phone)}</span>
                 </a>
                 <div className="hero__trust-sep" />
               </>

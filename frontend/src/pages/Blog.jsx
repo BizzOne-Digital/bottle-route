@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import Reveal from '../components/ui/Reveal';
 import { blogsApi } from '../utils/api';
 import './Blog.css';
+import Seo from '../components/Seo';
 
 export const formatDate = (d) => (d
   ? new Date(d).toLocaleDateString('en-CA', { year: 'numeric', month: 'long', day: 'numeric' })
@@ -22,6 +23,7 @@ export default function Blog() {
 
   return (
     <main className="blog">
+      <Seo path="/blog" />
       <section className="blog__hero">
         <Reveal className="container">
           <p className="section-eyebrow">Blog</p>

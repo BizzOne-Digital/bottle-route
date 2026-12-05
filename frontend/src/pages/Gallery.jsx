@@ -2,6 +2,8 @@ import { useState } from 'react';
 import { X } from 'lucide-react';
 import Reveal from '../components/ui/Reveal';
 import './Gallery.css';
+import Seo from '../components/Seo';
+import { useOrderNowModal } from '../context/OrderNowModalContext';
 
 // Placeholder gallery items — replace with real Cloudinary URLs once uploaded
 const GALLERY = [
@@ -21,23 +23,31 @@ const TABS = ['all', 'products', 'lifestyle', 'delivery'];
 export default function Gallery() {
   const [activeTab, setActiveTab] = useState('all');
   const [lightbox, setLightbox] = useState(null);
+  const { openOrderNowModal } = useOrderNowModal();
 
   const filtered = activeTab === 'all' ? GALLERY : GALLERY.filter(g => g.category === activeTab);
 
   return (
     <main className="gallery-page">
+      <Seo path="/gallery" />
       {/* Hero */}
       <section className="gallery-page__hero">
         <div className="gallery-page__hero-bg" />
         <Reveal className="container gallery-page__hero-content">
           <p className="section-eyebrow">Our World</p>
-          <h1 className="section-title">GALLERY</h1>
+          <h1 className="section-title">BOTTLE ROUTE GALLERY</h1>
           <p className="gallery-page__sub">A look inside Bottle Route — our products, our deliveries, our vibe.</p>
         </Reveal>
       </section>
 
       <section className="section gallery-page__main">
         <div className="container">
+          <h2 className="section-title gallery-page__h2">Products, parties and deliveries</h2>
+          <p className="gallery-page__intro">
+            Photos of the whisky, vodka, tequila, beer and party setups we deliver across Mississauga, Oakville,
+            Milton and Etobicoke. Like what you see?{' '}
+            <button type="button" className="btn btn-accent gallery-page__order" onClick={openOrderNowModal}>Order Now</button>
+          </p>
           {/* Filter tabs */}
           <div className="gallery-page__tabs">
             {TABS.map(t => (

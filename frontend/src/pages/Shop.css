@@ -88,3 +88,8 @@
 @media (max-width: 1024px) { .shop__grid { grid-template-columns: repeat(3, 1fr); } }
 @media (max-width: 768px) { .shop__grid { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 480px) { .shop__grid { grid-template-columns: 1fr; } }
+
+.shop__h2 { font-family: var(--font-display); font-size: 1.8rem; letter-spacing: .02em; margin-bottom: .25rem; }
+.shop__seo { margin-top: 4rem; display: grid; gap: 1rem; }
+.shop__seo p { color: var(--br-gray-light); max-width: 760px; }
+.shop__seo p a { color: var(--br-accent); text-decoration: underline; }

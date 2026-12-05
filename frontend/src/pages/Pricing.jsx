@@ -4,6 +4,10 @@ import { Check } from 'lucide-react';
 import { pricingApi } from '../utils/api';
 import Reveal from '../components/ui/Reveal';
 import './Pricing.css';
+import Seo from '../components/Seo';
+import { FaqList, CtaButtons } from '../components/ui/SeoBlocks';
+import { PAGE_META, CITY_PAGES } from '../seo/seoData';
+import { track } from '../utils/track';
 
 const DEFAULT_NOTE =
   'All prices shown exclude applicable taxes. Minimum order value may apply. Product prices visible in the shop.';
@@ -28,19 +32,22 @@ export default function Pricing() {
 
   return (
     <main className="pricing-page">
+      <Seo path="/pricing" />
       {/* Hero */}
       <section className="pricing-page__hero">
         <div className="pricing-page__hero-bg" />
         <Reveal className="container pricing-page__hero-content">
           <p className="section-eyebrow">Transparent Pricing</p>
           <h1 className="section-title">SIMPLE PRICING.<br /><span className="text-accent">NO SURPRISES.</span></h1>
-          <p className="pricing-page__sub">Choose how you order. All plans include fast delivery and full product access.</p>
+          <p className="pricing-page__sub">Standard delivery is $5.99 per order. Members pay $9.99 a month for free delivery across Mississauga, Oakville, Milton and Etobicoke.</p>
+          <CtaButtons location="pricing" />
         </Reveal>
       </section>
 
       {/* Plans */}
       <section className="section pricing-page__plans">
         <div className="container">
+          <h2 className="section-title pricing-page__h2">Standard delivery and membership</h2>
           {loading && <p className="pricing-page__sub">Loading pricing…</p>}
           <div className="pricing-page__grid">
             {plans.map(({ name, price, period, desc, features, cta, href, highlight }, i) => (
@@ -65,6 +72,7 @@ export default function Pricing() {
                   </ul>
                   <Link
                     to={href}
+                    onClick={() => { if (/member|9\.99/i.test(`${name} ${price}`)) track('sign_up', { method: 'membership' }); }}
                     className={`btn ${highlight ? 'btn-accent' : 'btn-outline-green'} pricing-card__cta`}
                   >
                     {cta}
@@ -99,6 +107,24 @@ export default function Pricing() {
             ))}
           </div>
         </Reveal>
+      </section>
+
+      {/* Areas + FAQs */}
+      <section className="section pricing-page__seo">
+        <div className="container">
+          <h2 className="section-title pricing-page__h2">Delivery areas</h2>
+          <p className="pricing-page__text">
+            The same simple pricing applies in every area we serve. Pay $5.99 for a single delivery, or join the
+            membership for $9.99 a month and get free delivery on your orders. Every order requires a 19+ adult with
+            valid government photo ID at the door.
+          </p>
+          <div className="pricing-page__areas">
+            {CITY_PAGES.map((c) => <Link key={c.path} to={c.path} className="btn btn-outline-green">Alcohol delivery {c.label}</Link>)}
+          </div>
+          <div style={{ marginTop: '3rem' }}>
+            <FaqList faqs={PAGE_META['/pricing'].faqs} title="Pricing FAQs" />
+          </div>
+        </div>
       </section>
 
       {/* FAQ note */}

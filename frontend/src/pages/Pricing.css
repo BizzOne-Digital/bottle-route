@@ -140,3 +140,8 @@
   .pricing-card--highlight { transform: none; }
   .pricing-page__fees-inner { grid-template-columns: 1fr; }
 }
+
+.pricing-page__h2 { font-size: clamp(1.8rem, 4vw, 2.6rem); margin-bottom: 1.5rem; }
+.pricing-page__text { color: var(--br-gray-light); max-width: 760px; margin-bottom: 1.25rem; }
+.pricing-page__areas { display: flex; flex-wrap: wrap; gap: .75rem; }
+.pricing-page__hero-content .seo-cta { justify-content: center; }

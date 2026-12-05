@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom';
 import { Zap, Package, Clock, Shield, Truck, Star, UtensilsCrossed } from 'lucide-react';
 import Reveal from '../components/ui/Reveal';
 import './Services.css';
+import Seo from '../components/Seo';
 
 const SERVICES = [
   {
@@ -45,6 +46,7 @@ const SERVICES = [
 export default function Services() {
   return (
     <main className="services">
+      <Seo path="/services" />
       {/* Hero */}
       <section className="services__hero">
         <div className="services__hero-bg" />

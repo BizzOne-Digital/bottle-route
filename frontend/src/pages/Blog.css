@@ -46,3 +46,8 @@
   .blog__hero { padding-top: 7rem; }
   .blog-post { padding-top: 6.5rem; }
 }
+
+.blog-post__related { margin-top: 3rem; padding: 1.5rem; border: 1px solid var(--br-border-strong); border-radius: 12px; background: var(--br-surface); }
+.blog-post__related h2 { font-size: 1.2rem; margin-bottom: .75rem; }
+.blog-post__related ul { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; margin-bottom: 1.25rem; }
+.blog-post__related a { color: var(--br-accent); text-decoration: underline; }

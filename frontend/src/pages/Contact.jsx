@@ -4,6 +4,8 @@ import toast from 'react-hot-toast';
 import Reveal from '../components/ui/Reveal';
 import { settingsApi } from '../utils/api';
 import './Contact.css';
+import Seo from '../components/Seo';
+import { telHref, formatPhone, track } from '../utils/track';
 
 export default function Contact() {
   const [form, setForm] = useState({ name: '', email: '', phone: '', subject: '', message: '' });
@@ -17,7 +19,7 @@ export default function Contact() {
   const email = settings?.email || 'info@bottleroute.ca';
 
   const CONTACT_INFO = [
-    ...(phoneNumber ? [{ icon: Phone, label: 'Phone', value: phoneNumber, href: `tel:${phoneNumber}` }] : []),
+    ...(phoneNumber ? [{ icon: Phone, label: 'Phone', value: formatPhone(phoneNumber), href: telHref(phoneNumber) }] : []),
     { icon: Mail, label: 'Email', value: email, href: `mailto:${email}` },
     { icon: Clock, label: 'Hours', value: 'Open Anytime', href: null },
     { icon: MapPin, label: 'Service Area', value: 'Mississauga, Oakville, Milton & Etobicoke', href: null },
@@ -48,6 +50,7 @@ export default function Contact() {
       form.message,
     ].filter(Boolean).join('\n');
 
+    track('generate_lead', { form: 'contact', subject: form.subject });
     window.open(`https://wa.me/${waNumber}?text=${encodeURIComponent(lines)}`, '_blank', 'noopener,noreferrer');
     toast.success('Opening WhatsApp to send your message...');
     setForm({ name: '', email: '', phone: '', subject: '', message: '' });
@@ -55,12 +58,13 @@ export default function Contact() {
 
   return (
     <main className="contact-page">
+      <Seo path="/contact" />
       {/* Hero */}
       <section className="contact-page__hero">
         <div className="contact-page__hero-bg" />
         <Reveal className="container contact-page__hero-content">
           <p className="section-eyebrow">Get In Touch</p>
-          <h1 className="section-title">CONTACT US</h1>
+          <h1 className="section-title">CONTACT BOTTLE ROUTE</h1>
           <p className="contact-page__sub">Questions, bulk orders, or just want to say hi — we're here.</p>
         </Reveal>
       </section>
@@ -82,7 +86,7 @@ export default function Contact() {
                   <div>
                     <p className="contact-info-card__label">{label}</p>
                     {href
-                      ? <a href={href} className="contact-info-card__value">{value}</a>
+                      ? <a href={href} onClick={() => href.startsWith('tel:') && track('click_to_call', { location: 'contact' })} className="contact-info-card__value">{value}</a>
                       : <p className="contact-info-card__value">{value}</p>
                     }
                   </div>
@@ -120,6 +124,7 @@ export default function Contact() {
                   <select className="form-select" {...f('subject')} required>
                     <option value="">Select a topic</option>
                     <option>Order Support</option>
+                    <option>Party / Bulk Order</option>
                     <option>Bulk / Corporate Order</option>
                     <option>Partnership Inquiry</option>
                     <option>Feedback</option>

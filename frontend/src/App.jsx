@@ -1,4 +1,4 @@
-import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
+import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import { Toaster } from 'react-hot-toast';
 import { AuthProvider } from './hooks/useAuth';
 import { OrderNowModalProvider } from './context/OrderNowModalContext';
@@ -19,6 +19,10 @@ import Pricing from './pages/Pricing';
 import Contact from './pages/Contact';
 import Blog from './pages/Blog';
 import BlogPost from './pages/BlogPost';
+import LandingPage from './pages/LandingPage';
+import Faq from './pages/Faq';
+import NotFound from './pages/NotFound';
+import { LANDING_PAGES } from './seo/seoData';
 
 // Admin Pages
 import AdminLogin from './pages/admin/AdminLogin';
@@ -62,6 +66,11 @@ export default function App() {
             <Route path="/contact" element={<Contact />} />
             <Route path="/blog" element={<Blog />} />
             <Route path="/blog/:slug" element={<BlogPost />} />
+            <Route path="/faq" element={<Faq />} />
+            {Object.keys(LANDING_PAGES).map((path) => (
+              <Route key={path} path={path} element={<LandingPage />} />
+            ))}
+            <Route path="*" element={<NotFound />} />
           </Route>
 
           {/* Admin */}
@@ -81,8 +90,6 @@ export default function App() {
             <Route path="settings" element={<AdminSettings />} />
           </Route>
 
-          {/* Fallback */}
-          <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </BrowserRouter>
       </OrderNowModalProvider>

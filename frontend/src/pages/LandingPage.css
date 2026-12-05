@@ -1,0 +1,26 @@
+.landing__hero { padding: 9rem 0 4rem; background: linear-gradient(180deg, var(--br-black), var(--br-dark)); border-bottom: 1px solid var(--br-border); }
+.landing__value { color: var(--br-accent); font-weight: 600; margin: .75rem 0 1rem; font-size: .95rem; }
+.landing__intro { max-width: 760px; color: var(--br-gray-light); font-size: 1.05rem; }
+.landing__section .section-title { margin-bottom: 1.5rem; font-size: clamp(1.8rem, 4vw, 2.6rem); }
+.landing__section--alt { background: var(--br-surface); }
+.landing__cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; }
+.landing__card { padding: 1.25rem; border: 1px solid var(--br-border); border-radius: 12px; background: var(--br-surface); transition: border-color var(--transition), transform var(--transition); }
+.landing__card:hover { border-color: var(--br-accent); transform: translateY(-2px); }
+.landing__card h3 { font-size: 1.05rem; margin-bottom: .35rem; }
+.landing__card p { color: var(--br-gray); font-size: .9rem; }
+.landing__steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.25rem; list-style: none; }
+.landing__steps span { font-family: var(--font-display); color: var(--br-accent); font-size: 2rem; }
+.landing__steps h3 { margin: .25rem 0; }
+.landing__steps p, .landing__note { color: var(--br-gray-light); }
+.landing__note { margin-top: 1rem; max-width: 760px; }
+.landing__note a, .landing__why a { color: var(--br-accent); text-decoration: underline; }
+.landing__chips { display: flex; flex-wrap: wrap; gap: .6rem; }
+.landing__chips li { padding: .45rem .9rem; border: 1px solid var(--br-border-strong); border-radius: 999px; font-size: .9rem; }
+.landing__links { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.5rem; }
+.landing__links--small a { color: var(--br-gray-light); font-size: .9rem; text-decoration: underline; }
+.landing__links--small a:hover { color: var(--br-accent); }
+.landing__table { width: 100%; max-width: 640px; border-collapse: collapse; }
+.landing__table th, .landing__table td { text-align: left; padding: .8rem 1rem; border-bottom: 1px solid var(--br-border); }
+.landing__table th { color: var(--br-gray); font-weight: 500; width: 45%; }
+.landing__why { display: grid; gap: .6rem; margin-bottom: 1.5rem; padding-left: 1.2rem; list-style: disc; color: var(--br-gray-light); }
+.landing__bottom { text-align: left; }

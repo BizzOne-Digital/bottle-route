@@ -1,4 +1,5 @@
 import { ShoppingCart, Heart } from 'lucide-react';
+import { track } from '../../utils/track';
 import './ProductCard.css';
 
 export default function ProductCard({ product }) {
@@ -25,7 +26,11 @@ export default function ProductCard({ product }) {
         </div>
         <div className="product-card__footer">
           <span className="product-card__price">${price.toFixed(2)}</span>
-          <button className="btn btn-primary product-card__cta" disabled={!inStock}>
+          <button
+            className="btn btn-primary product-card__cta"
+            disabled={!inStock}
+            onClick={() => track('add_to_cart', { currency: 'CAD', value: price, items: [{ item_name: name, item_category: category, price }] })}
+          >
             <ShoppingCart size={15} />
             {inStock ? 'Add to Cart' : 'Unavailable'}
           </button>

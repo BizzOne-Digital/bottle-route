@@ -118,3 +118,7 @@
 
 @media (max-width: 768px) { .gallery-page__grid { columns: 2; } }
 @media (max-width: 480px) { .gallery-page__grid { columns: 1; } }
+
+.gallery-page__h2 { font-size: clamp(1.6rem, 3.5vw, 2.2rem); margin-bottom: .75rem; }
+.gallery-page__intro { color: var(--br-gray-light); margin-bottom: 2rem; max-width: 760px; }
+.gallery-page__order { margin-left: .5rem; padding: .45rem 1rem; }

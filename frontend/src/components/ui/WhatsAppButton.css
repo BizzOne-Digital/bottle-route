@@ -27,3 +27,8 @@
     height: 50px;
   }
 }
+
+/* Sit above the sticky mobile Order/Call bar */
+@media (max-width: 768px) {
+  .whatsapp-fab { bottom: 5rem; }
+}

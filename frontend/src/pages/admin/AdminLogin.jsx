@@ -1,3 +1,4 @@
+import Seo from '../../components/Seo';
 import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { useAuth } from '../../hooks/useAuth';
@@ -28,6 +29,7 @@ export default function AdminLogin() {
 
   return (
     <div className="admin-login">
+      <Seo title="Admin Login | Bottle Route" noindex />
       <div className="admin-login__card">
         <div className="admin-login__logo">
           <div className="admin-login__logo-icon"><Zap size={22} /></div>

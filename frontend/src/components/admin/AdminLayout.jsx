@@ -1,3 +1,4 @@
+import Seo from '../Seo';
 import { useState } from 'react';
 import { Link, useLocation, useNavigate, Outlet } from 'react-router-dom';
 import { useAuth } from '../../hooks/useAuth';
@@ -31,6 +32,7 @@ export default function AdminLayout() {
 
   return (
     <div className={`admin-layout${sidebarOpen ? '' : ' admin-layout--collapsed'}`}>
+      <Seo title="Admin | Bottle Route" noindex />
       {/* Mobile overlay */}
       {mobileOpen && <div className="admin-mobile-overlay" onClick={() => setMobileOpen(false)} />}
 

@@ -187,3 +187,13 @@
   .home__regulars-header { flex-direction: column; align-items: flex-start; }
   .home__premium-header { flex-direction: column; align-items: flex-start; }
 }
+
+/* SEO content sections */
+.home__seo .section-title { font-size: clamp(1.8rem, 4vw, 2.6rem); margin-bottom: 1rem; }
+.home__seo p { color: var(--br-gray-light); margin-bottom: 1rem; max-width: 760px; }
+.home__seo a:not(.btn):not(.seo-member) { color: var(--br-accent); text-decoration: underline; }
+.home__seo-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 3rem; }
+.home__seo-list { display: grid; gap: .75rem; color: var(--br-gray-light); }
+.home__seo-areas { margin-top: 3.5rem; }
+.home__seo-links { display: flex; flex-wrap: wrap; gap: .75rem; }
+.home__seo-more { margin-top: 1.25rem; }

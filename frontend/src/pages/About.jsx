@@ -3,6 +3,7 @@ import { ShoppingBag, Clock, Shield, MapPin, Heart } from 'lucide-react';
 import Reveal from '../components/ui/Reveal';
 import { useOrderNowModal } from '../context/OrderNowModalContext';
 import './About.css';
+import Seo from '../components/Seo';
 
 const VALUES = [
   { icon: Clock, title: 'Reliable Delivery', desc: 'We guarantee dependable delivery — your order at your door, every time.' },
@@ -22,6 +23,7 @@ export default function About() {
   const { openOrderNowModal } = useOrderNowModal();
   return (
     <main className="about">
+      <Seo path="/about" />
       {/* Hero */}
       <section className="about__hero">
         <div className="about__hero-bg" />

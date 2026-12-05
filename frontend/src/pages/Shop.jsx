@@ -5,6 +5,9 @@ import ProductCard from '../components/ui/ProductCard';
 import Reveal from '../components/ui/Reveal';
 import { productsApi } from '../utils/api';
 import './Shop.css';
+import Seo from '../components/Seo';
+import { Link } from 'react-router-dom';
+import { MembershipBanner } from '../components/ui/SeoBlocks';
 
 const CATEGORIES = ['all', 'vodka', 'whisky', 'tequila', 'rum', 'brandy', 'beer', 'cooler', 'gin', 'wine', 'convenience', 'other'];
 
@@ -31,12 +34,13 @@ export default function Shop() {
 
   return (
     <main className="shop">
+      <Seo path="/shop" />
       {/* Page header */}
       <div className="shop__header">
         <Reveal className="container">
           <p className="section-eyebrow">Our Selection</p>
           <h1 className="section-title">SHOP ALL PRODUCTS</h1>
-          <p className="shop__sub">Premium alcohol & convenience delivered to your door.</p>
+          <p className="shop__sub">Beer, wine, spirits and convenience items delivered in Mississauga, Oakville, Milton & Etobicoke. $5.99 delivery, 19+ ID required.</p>
         </Reveal>
       </div>
 
@@ -82,6 +86,9 @@ export default function Shop() {
           </div>
         ) : (
           <>
+            <h2 className="shop__h2">
+              {activeCategory === 'all' ? 'All products' : `${activeCategory.charAt(0).toUpperCase() + activeCategory.slice(1)}`}
+            </h2>
             <p className="shop__count">{filtered.length} products</p>
             <div className="shop__grid">
               {filtered.map((p, i) => (
@@ -92,6 +99,15 @@ export default function Shop() {
             </div>
           </>
         )}
+        <div className="shop__seo">
+          <MembershipBanner />
+          <h2 className="shop__h2">Order alcohol online for delivery</h2>
+          <p>
+            Browse vodka, whisky, tequila, rum, brandy, gin, beer, coolers, wine and convenience items, then check out
+            for delivery to your door. Looking for something specific? See <Link to="/beer-delivery">beer delivery</Link>,{' '}
+            <Link to="/wine-delivery">wine delivery</Link> or <Link to="/liquor-delivery">liquor delivery</Link>.
+          </p>
+        </div>
       </div>
     </main>
   );
