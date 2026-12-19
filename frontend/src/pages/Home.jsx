@@ -8,7 +8,7 @@ import { productsApi } from '../utils/api';
 import { useOrderNowModal } from '../context/OrderNowModalContext';
 import './Home.css';
 import Seo from '../components/Seo';
-import { FaqList, MembershipBanner } from '../components/ui/SeoBlocks';
+import { FaqList } from '../components/ui/SeoBlocks';
 import { CITY_PAGES, HOME_FAQS } from '../seo/seoData';
 
 const HOW_IT_WORKS = [
@@ -175,15 +175,6 @@ export default function Home() {
           </div>
         </div>
 
-        <div className="container home__seo-areas">
-          <h2 className="section-title">Pricing and membership</h2>
-          <p>
-            Standard delivery is a flat $5.99 per order. If you order often, the Bottle Route membership gives you free
-            delivery for $9.99 a month. Product prices are shown in the <Link to="/shop">shop</Link>, and full details are on
-            our <Link to="/pricing">pricing page</Link>.
-          </p>
-          <MembershipBanner />
-        </div>
 
         <div className="container home__seo-areas">
           <FaqList faqs={HOME_FAQS} title="Alcohol delivery FAQs" />

@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { ShoppingBag, Phone, Star, ChevronRight } from 'lucide-react';
+import { ShoppingBag, Phone } from 'lucide-react';
 import { useOrderNowModal } from '../../context/OrderNowModalContext';
 import usePhone from '../../hooks/usePhone';
 import { telHref, formatPhone, track } from '../../utils/track';
@@ -16,7 +16,7 @@ export function Breadcrumbs({ name }) {
   );
 }
 
-// Order Now / Call / Join for $9.99/month buttons, shown above the fold.
+// Order Now / Call buttons, shown above the fold.
 export function CtaButtons({ location = 'page' }) {
   const { openOrderNowModal } = useOrderNowModal();
   const phone = usePhone();
@@ -30,9 +30,6 @@ export function CtaButtons({ location = 'page' }) {
           <Phone size={16} /> Call {formatPhone(phone)}
         </a>
       )}
-      <Link className="btn btn-outline-green" to="/pricing">
-        <Star size={16} /> Join for $9.99/month
-      </Link>
     </div>
   );
 }
@@ -41,19 +38,10 @@ export function TrustStrip() {
   return (
     <ul className="seo-trust">
       <li>Local team</li>
-      <li>$5.99 delivery</li>
+      <li>Fast delivery</li>
       <li>19+ ID checked</li>
       <li>Mississauga, Oakville, Milton, Etobicoke</li>
     </ul>
-  );
-}
-
-export function MembershipBanner() {
-  return (
-    <Link to="/pricing" className="seo-member">
-      <span><strong>Free delivery for $9.99/month.</strong> Join the Bottle Route membership.</span>
-      <ChevronRight size={18} />
-    </Link>
   );
 }
 

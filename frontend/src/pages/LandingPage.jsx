@@ -1,13 +1,13 @@
 import { Link, useLocation } from 'react-router-dom';
 import Seo from '../components/Seo';
 import Reveal from '../components/ui/Reveal';
-import { Breadcrumbs, CtaButtons, TrustStrip, MembershipBanner, FaqList } from '../components/ui/SeoBlocks';
+import { Breadcrumbs, CtaButtons, TrustStrip, FaqList } from '../components/ui/SeoBlocks';
 import { LANDING_PAGES, CITY_PAGES, CATEGORY_PAGES } from '../seo/seoData';
 import './LandingPage.css';
 
 const HOW = [
   { t: 'Choose', d: 'Browse beer, wine, spirits, mixers and snacks online, or call us to order.' },
-  { t: 'Pay', d: 'Check out securely. Delivery is a flat $5.99, or free with a membership.' },
+  { t: 'Pay', d: 'Check out securely online or order by phone.' },
   { t: 'Show ID', d: 'Show valid government photo ID at the door. Every delivery is 19+ only.' },
 ];
 
@@ -34,7 +34,7 @@ export default function LandingPage() {
           <Breadcrumbs name={page.h1} />
           <p className="section-eyebrow">{page.eyebrow}</p>
           <h1 className="section-title">{page.h1}</h1>
-          <p className="landing__value">$5.99 delivery · Free with $9.99/month membership · 19+ ID required at delivery</p>
+          <p className="landing__value">Fast local delivery · 19+ ID required at delivery</p>
           <p className="landing__intro">{page.intro}</p>
           <CtaButtons location={pathname} />
           <TrustStrip />
@@ -107,16 +107,14 @@ export default function LandingPage() {
 
       <section className="section landing__section landing__section--alt">
         <div className="container">
-          <h2 className="section-title">Delivery fees{isCity ? ` in ${page.city}` : ''}</h2>
+          <h2 className="section-title">Delivery details{isCity ? ` in ${page.city}` : ''}</h2>
           <table className="landing__table">
             <tbody>
-              <tr><th scope="row">Standard delivery</th><td>$5.99 per order</td></tr>
-              <tr><th scope="row">Membership</th><td>$9.99/month, free delivery</td></tr>
               <tr><th scope="row">Age requirement</th><td>19+ with valid government photo ID</td></tr>
               <tr><th scope="row">Areas</th><td>Mississauga, Oakville, Milton, Etobicoke</td></tr>
             </tbody>
           </table>
-          <p className="landing__note">See full details on our <Link to="/pricing">delivery pricing page</Link> or read the <Link to="/faq">alcohol delivery FAQ</Link>.</p>
+          <p className="landing__note">See our <Link to="/pricing">pricing page</Link> or read the <Link to="/faq">alcohol delivery FAQ</Link>.</p>
         </div>
       </section>
 
@@ -124,12 +122,10 @@ export default function LandingPage() {
         <div className="container">
           <h2 className="section-title">Why order from Bottle Route</h2>
           <ul className="landing__why">
-            <li>Flat $5.99 delivery fee, or free delivery with a $9.99/month membership.</li>
             <li>One local team serving Mississauga, Oakville, Milton and Etobicoke.</li>
             <li>Beer, wine, spirits, snacks and mixers in a single order.</li>
             <li>Responsible service: every order is ID-checked at the door.</li>
           </ul>
-          <MembershipBanner />
         </div>
       </section>
 

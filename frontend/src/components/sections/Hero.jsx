@@ -35,7 +35,7 @@ export default function Hero() {
 
           <p className="hero__sub">
             Premium alcohol & convenience delivered to your door.
-            $5.99 delivery in Mississauga, Oakville, Milton & Etobicoke. 19+ ID required at delivery.
+            19+ service in Mississauga, Oakville, Milton & Etobicoke.
           </p>
 
           <div className="hero__actions">

@@ -39,7 +39,7 @@ export default function Pricing() {
         <Reveal className="container pricing-page__hero-content">
           <p className="section-eyebrow">Transparent Pricing</p>
           <h1 className="section-title">SIMPLE PRICING.<br /><span className="text-accent">NO SURPRISES.</span></h1>
-          <p className="pricing-page__sub">Standard delivery is $5.99 per order. Members pay $9.99 a month for free delivery across Mississauga, Oakville, Milton and Etobicoke.</p>
+          <p className="pricing-page__sub">Choose how you order. Delivery available across Mississauga, Oakville, Milton and Etobicoke.</p>
           <CtaButtons location="pricing" />
         </Reveal>
       </section>
@@ -47,7 +47,7 @@ export default function Pricing() {
       {/* Plans */}
       <section className="section pricing-page__plans">
         <div className="container">
-          <h2 className="section-title pricing-page__h2">Standard delivery and membership</h2>
+          <h2 className="section-title pricing-page__h2">Delivery plans</h2>
           {loading && <p className="pricing-page__sub">Loading pricing…</p>}
           <div className="pricing-page__grid">
             {plans.map(({ name, price, period, desc, features, cta, href, highlight }, i) => (
@@ -114,8 +114,7 @@ export default function Pricing() {
         <div className="container">
           <h2 className="section-title pricing-page__h2">Delivery areas</h2>
           <p className="pricing-page__text">
-            The same simple pricing applies in every area we serve. Pay $5.99 for a single delivery, or join the
-            membership for $9.99 a month and get free delivery on your orders. Every order requires a 19+ adult with
+            We deliver to every area listed below. Every order requires a 19+ adult with
             valid government photo ID at the door.
           </p>
           <div className="pricing-page__areas">

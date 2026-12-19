@@ -7,7 +7,6 @@ import { productsApi } from '../utils/api';
 import './Shop.css';
 import Seo from '../components/Seo';
 import { Link } from 'react-router-dom';
-import { MembershipBanner } from '../components/ui/SeoBlocks';
 
 const CATEGORIES = ['all', 'vodka', 'whisky', 'tequila', 'rum', 'brandy', 'beer', 'cooler', 'gin', 'wine', 'convenience', 'other'];
 
@@ -40,7 +39,7 @@ export default function Shop() {
         <Reveal className="container">
           <p className="section-eyebrow">Our Selection</p>
           <h1 className="section-title">SHOP ALL PRODUCTS</h1>
-          <p className="shop__sub">Beer, wine, spirits and convenience items delivered in Mississauga, Oakville, Milton & Etobicoke. $5.99 delivery, 19+ ID required.</p>
+          <p className="shop__sub">Beer, wine, spirits and convenience items delivered in Mississauga, Oakville, Milton & Etobicoke. 19+ ID required.</p>
         </Reveal>
       </div>
 
@@ -100,7 +99,6 @@ export default function Shop() {
           </>
         )}
         <div className="shop__seo">
-          <MembershipBanner />
           <h2 className="shop__h2">Order alcohol online for delivery</h2>
           <p>
             Browse vodka, whisky, tequila, rum, brandy, gin, beer, coolers, wine and convenience items, then check out

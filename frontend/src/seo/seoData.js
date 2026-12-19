@@ -6,18 +6,12 @@ export const SITE_NAME = 'Bottle Route';
 export const SITE_EMAIL = 'info@bottleroute.ca';
 export const DEFAULT_OG_IMAGE = '/hero.png';
 export const AREAS = ['Mississauga', 'Oakville', 'Milton', 'Etobicoke'];
-export const DELIVERY_FEE = '5.99';
-export const MEMBERSHIP_PRICE = '9.99';
 
 // ---------- Shared FAQ answers ----------
 const FAQ_ID = {
   q: 'Do I need ID for alcohol delivery?',
   a: 'Yes. The person receiving the order must be 19 or older and show valid government photo ID. If no one 19+ with valid ID is available, the alcohol cannot be handed over.',
 };
-const FAQ_FEE = (city) => ({
-  q: `How much is alcohol delivery in ${city}?`,
-  a: `Standard delivery is $${DELIVERY_FEE} per order. Members pay $${MEMBERSHIP_PRICE} a month for free delivery.`,
-});
 const FAQ_MIX = {
   q: 'Can I order snacks and mixers with my alcohol?',
   a: 'Yes. Mixers, soft drinks, ice, snacks and party supplies can be added to the same order and arrive together.',
@@ -30,15 +24,14 @@ export const LANDING_PAGES = {
     city: 'Mississauga',
     areaName: 'Mississauga',
     title: 'Alcohol Delivery Mississauga | Beer, Wine & Liquor',
-    description: 'Order beer, wine and liquor in Mississauga and get it delivered fast. $5.99 delivery or free with membership. 19+ ID at the door. Order or call now.',
+    description: 'Order beer, wine and liquor in Mississauga and get it delivered fast. Fast local delivery, 19+ ID at the door. Order or call now.',
     h1: 'Alcohol Delivery in Mississauga',
     eyebrow: 'Mississauga, ON',
-    intro: 'Bottle Route delivers beer, wine, spirits, coolers and convenience items to homes, condos and offices across Mississauga. Whether you are hosting friends in Port Credit, running low before a game night in Meadowvale or planning a late dinner near City Centre, we bring your order to the door for a flat $5.99 delivery fee, or free with a $9.99/month membership. Every order is handed over only to an adult 19+ with valid government photo ID.',
+    intro: 'Bottle Route delivers beer, wine, spirits, coolers and convenience items to homes, condos and offices across Mississauga. Whether you are hosting friends in Port Credit, running low before a game night in Meadowvale or planning a late dinner near City Centre, we bring your order to the door fast. Every order is handed over only to an adult 19+ with valid government photo ID.',
     neighbourhoods: ['Port Credit', 'Streetsville', 'Meadowvale', 'Erin Mills', 'City Centre', 'Malton', 'Cooksville', 'Churchill Meadows'],
     localNote: 'Mississauga is our busiest area, from the Square One condo towers to quiet streets in Lorne Park. Condo buzzer codes and unit numbers in the order notes help our drivers get to you faster.',
     guide: { label: 'Late Night Alcohol Delivery in Mississauga', href: '/blog' },
     faqs: [
-      FAQ_FEE('Mississauga'),
       FAQ_ID,
       { q: 'Do you deliver to condos in Mississauga City Centre?', a: 'Yes. Add your unit number and buzzer code in the order notes and have your ID ready when the driver calls up.' },
       { q: 'Which parts of Mississauga do you cover?', a: 'We deliver across Mississauga, including Port Credit, Streetsville, Meadowvale, Erin Mills, City Centre, Malton, Cooksville and Churchill Meadows.' },
@@ -50,15 +43,14 @@ export const LANDING_PAGES = {
     city: 'Oakville',
     areaName: 'Oakville',
     title: 'Alcohol Delivery Oakville | Same-Day | Bottle Route',
-    description: 'Same-day beer, wine and spirits delivery in Oakville. $5.99 delivery or free with a $9.99/month membership. 19+ ID required. Order online or call.',
+    description: 'Same-day beer, wine and spirits delivery in Oakville. Fast local delivery, 19+ ID required. Order online or call.',
     h1: 'Alcohol Delivery in Oakville',
     eyebrow: 'Oakville, ON',
-    intro: 'Need wine for a dinner party in Glen Abbey or a case of beer for the backyard in Bronte? Bottle Route offers same-day alcohol delivery across Oakville, bringing beer, wine, spirits and party supplies straight to your door. Delivery is a flat $5.99 per order, and members get free delivery for $9.99 a month. Our drivers check that the person receiving the order is 19 or older with valid government photo ID.',
+    intro: 'Need wine for a dinner party in Glen Abbey or a case of beer for the backyard in Bronte? Bottle Route offers same-day alcohol delivery across Oakville, bringing beer, wine, spirits and party supplies straight to your door. Our drivers check that the person receiving the order is 19 or older with valid government photo ID.',
     neighbourhoods: ['Bronte', 'Glen Abbey', 'Downtown Oakville', 'Joshua Creek', 'River Oaks', 'West Oak Trails', 'Clearview'],
     localNote: 'Oakville orders often come from family homes and summer backyard gatherings. For larger party orders, contact us ahead of time so we can make sure everything you need is in stock.',
     guide: { label: 'Same-Day Alcohol Delivery in Oakville', href: '/blog' },
     faqs: [
-      FAQ_FEE('Oakville'),
       FAQ_ID,
       { q: 'Do you offer same-day alcohol delivery in Oakville?', a: 'Yes. Orders placed online or by phone are delivered the same day across Oakville.' },
       { q: 'Can I place a large party order in Oakville?', a: 'Yes. For bulk or party orders, call us or use the contact form so we can confirm stock and timing in advance.' },
@@ -70,15 +62,14 @@ export const LANDING_PAGES = {
     city: 'Milton',
     areaName: 'Milton',
     title: 'Alcohol Delivery Milton | Beer, Wine & Liquor',
-    description: 'Fast beer, wine and liquor delivery in Milton, ON. $5.99 delivery or free with membership, 19+ ID at delivery. Order online or call Bottle Route.',
+    description: 'Fast beer, wine and liquor delivery in Milton, ON. Fast local delivery, 19+ ID at delivery. Order online or call Bottle Route.',
     h1: 'Alcohol Delivery in Milton',
     eyebrow: 'Milton, ON',
-    intro: 'Milton is growing fast, and getting to the store is not always convenient. Bottle Route delivers beer, wine, liquor, coolers and snacks to homes across Milton, from Old Milton to the newer streets in Hawthorne Village and Willmott. Pay a flat $5.99 delivery fee, or join our $9.99/month membership for free delivery on every order. Every delivery requires a 19+ adult with valid government photo ID.',
+    intro: 'Milton is growing fast, and getting to the store is not always convenient. Bottle Route delivers beer, wine, liquor, coolers and snacks to homes across Milton, from Old Milton to the newer streets in Hawthorne Village and Willmott. Every delivery requires a 19+ adult with valid government photo ID.',
     neighbourhoods: ['Old Milton', 'Timberlea', 'Hawthorne Village', 'Willmott', 'Harrison', 'Ford', 'Beaty'],
     localNote: 'Many Milton neighbourhoods are new builds, so please double-check your full street address and unit number before you place your order.',
     guide: { label: 'Alcohol delivery guides', href: '/blog' },
     faqs: [
-      FAQ_FEE('Milton'),
       FAQ_ID,
       { q: 'Do you deliver to new neighbourhoods in Milton?', a: 'Yes. We deliver across Milton, including Hawthorne Village, Willmott, Harrison and Ford. Enter your full address so the driver can find you.' },
       { q: 'What can I order for delivery in Milton?', a: 'Beer, wine, vodka, whisky, tequila, rum, gin, coolers, mixers, snacks and party supplies, all in one order.' },
@@ -90,15 +81,14 @@ export const LANDING_PAGES = {
     city: 'Etobicoke',
     areaName: 'Etobicoke, Toronto',
     title: 'Alcohol Delivery Etobicoke | Wine, Beer & Liquor',
-    description: 'Wine, beer and liquor delivered to your door in Etobicoke. $5.99 delivery, free with membership, 19+ ID required. Order online or call Bottle Route.',
+    description: 'Wine, beer and liquor delivered to your door in Etobicoke. Fast local delivery, 19+ ID required. Order online or call Bottle Route.',
     h1: 'Alcohol Delivery in Etobicoke',
     eyebrow: 'Etobicoke, Toronto',
-    intro: 'Bottle Route brings wine, beer, liquor and convenience items to Etobicoke, from lakeside condos in Mimico and Humber Bay to homes in Islington and The Kingsway. Pick a bottle of red for dinner, a case of beer for the game or mixers for a get-together, and we deliver it for a flat $5.99, or free with a $9.99/month membership. The person receiving the order must be 19+ with valid government photo ID.',
+    intro: 'Bottle Route brings wine, beer, liquor and convenience items to Etobicoke, from lakeside condos in Mimico and Humber Bay to homes in Islington and The Kingsway. Pick a bottle of red for dinner, a case of beer for the game or mixers for a get-together, and we deliver it to your door. The person receiving the order must be 19+ with valid government photo ID.',
     neighbourhoods: ['Mimico', 'Humber Bay', 'Islington', 'The Kingsway', 'Long Branch', 'New Toronto', 'Rexdale'],
     localNote: 'Wine is one of the most popular orders in Etobicoke. Check our wine selection for reds, whites and sparkling options that pair well with dinner at home.',
     guide: { label: 'Wine Delivery in Etobicoke', href: '/blog' },
     faqs: [
-      FAQ_FEE('Etobicoke'),
       FAQ_ID,
       { q: 'Do you deliver wine in Etobicoke?', a: 'Yes. Red, white and sparkling wine can be delivered across Etobicoke, along with beer, spirits and mixers.' },
       { q: 'Do you deliver to Humber Bay and Mimico condos?', a: 'Yes. Add your unit number and buzzer code in the order notes and have your ID ready at the door.' },
@@ -109,14 +99,13 @@ export const LANDING_PAGES = {
     type: 'category',
     category: 'beer',
     title: 'Beer Delivery Mississauga, Oakville & Milton',
-    description: 'Cold beer delivered fast: cases, tall cans and coolers to Mississauga, Oakville, Milton and Etobicoke. $5.99 delivery, 19+ ID required. Order now.',
+    description: 'Cold beer delivered fast: cases, tall cans and coolers to Mississauga, Oakville, Milton and Etobicoke. 19+ ID required. Order now.',
     h1: 'Beer Delivery',
     eyebrow: 'Cold Beer, Delivered',
-    intro: 'From a six-pack for the game to cases for a backyard party, Bottle Route delivers beer and coolers across Mississauga, Oakville, Milton and Etobicoke. Choose lagers, IPAs, tall cans and ready-to-drink coolers, add snacks and ice to the same order, and pay a flat $5.99 delivery fee, or nothing with a $9.99/month membership. Valid government photo ID showing you are 19+ is required at the door.',
+    intro: 'From a six-pack for the game to cases for a backyard party, Bottle Route delivers beer and coolers across Mississauga, Oakville, Milton and Etobicoke. Choose lagers, IPAs, tall cans and ready-to-drink coolers, add snacks and ice to the same order. Valid government photo ID showing you are 19+ is required at the door.',
     highlights: ['Lagers and pilsners', 'IPAs and craft beer', 'Tall cans and cases', 'Coolers and seltzers', 'Ice, cups and snacks'],
     shopLink: '/shop?category=beer',
     faqs: [
-      { q: 'How much does beer delivery cost?', a: `Standard delivery is $${DELIVERY_FEE} per order. Members pay $${MEMBERSHIP_PRICE} a month for free delivery.` },
       FAQ_ID,
       { q: 'Can I order cases of beer for a party?', a: 'Yes. For large party orders, contact us in advance so we can confirm stock and timing.' },
       { q: 'Where do you deliver beer?', a: 'We deliver beer across Mississauga, Oakville, Milton and Etobicoke.' },
@@ -129,11 +118,10 @@ export const LANDING_PAGES = {
     description: 'Red, white and sparkling wine delivered across Mississauga, Etobicoke, Oakville and Milton. Perfect for dinners and date nights. 19+ ID required.',
     h1: 'Wine Delivery',
     eyebrow: 'Red, White & Sparkling',
-    intro: 'Planning a dinner at home, a date night or a celebration? Bottle Route delivers red, white, rosé and sparkling wine across Mississauga, Etobicoke, Oakville and Milton. Add mixers, snacks or a second bottle to the same order and pay one flat $5.99 delivery fee, or get free delivery with a $9.99/month membership. Have your valid government photo ID ready: every delivery is 19+ only.',
+    intro: 'Planning a dinner at home, a date night or a celebration? Bottle Route delivers red, white, rosé and sparkling wine across Mississauga, Etobicoke, Oakville and Milton. Add mixers, snacks or a second bottle to the same order. Have your valid government photo ID ready: every delivery is 19+ only.',
     highlights: ['Red wine', 'White wine', 'Rosé', 'Sparkling and champagne', 'Gift-ready bottles'],
     shopLink: '/shop?category=wine',
     faqs: [
-      { q: 'How much does wine delivery cost?', a: `Standard delivery is $${DELIVERY_FEE} per order. Members pay $${MEMBERSHIP_PRICE} a month for free delivery.` },
       FAQ_ID,
       { q: 'Do you deliver wine in Etobicoke?', a: 'Yes. We deliver wine across Etobicoke as well as Mississauga, Oakville and Milton.' },
       { q: 'Can I send wine as a gift?', a: 'Yes, as long as the person receiving it is 19 or older and can show valid government photo ID.' },
@@ -143,10 +131,10 @@ export const LANDING_PAGES = {
     type: 'category',
     category: 'whisky',
     title: 'Liquor Delivery Mississauga | Whisky, Vodka, Tequila',
-    description: 'Whisky, vodka, tequila, rum, gin and brandy delivered in Mississauga, Oakville, Milton and Etobicoke. $5.99 delivery, 19+ ID at the door.',
+    description: 'Whisky, vodka, tequila, rum, gin and brandy delivered in Mississauga, Oakville, Milton and Etobicoke. Fast delivery, 19+ ID at the door.',
     h1: 'Liquor and Spirits Delivery',
     eyebrow: 'Spirits, Delivered',
-    intro: 'Bottle Route delivers whisky, vodka, tequila, rum, gin and brandy across Mississauga, Oakville, Milton and Etobicoke. Stock up on a favourite bottle, pick up something premium for a celebration, or grab mixers and ice for cocktails, all in one order. Delivery is a flat $5.99, or free with our $9.99/month membership. Every order is checked at the door: 19+ with valid government photo ID only.',
+    intro: 'Bottle Route delivers whisky, vodka, tequila, rum, gin and brandy across Mississauga, Oakville, Milton and Etobicoke. Stock up on a favourite bottle, pick up something premium for a celebration, or grab mixers and ice for cocktails, all in one order. Every order is checked at the door: 19+ with valid government photo ID only.',
     highlights: ['Whisky and bourbon', 'Vodka', 'Tequila', 'Rum', 'Gin', 'Brandy and cognac'],
     shopLink: '/shop',
     shopLinks: [
@@ -158,7 +146,6 @@ export const LANDING_PAGES = {
       { label: 'Brandy', href: '/shop?category=brandy' },
     ],
     faqs: [
-      { q: 'How much does liquor delivery cost?', a: `Standard delivery is $${DELIVERY_FEE} per order. Members pay $${MEMBERSHIP_PRICE} a month for free delivery.` },
       FAQ_ID,
       { q: 'What spirits can I order?', a: 'Whisky, vodka, tequila, rum, gin and brandy, plus mixers, ice and snacks in the same order.' },
       { q: 'Where do you deliver liquor?', a: 'We deliver across Mississauga, Oakville, Milton and Etobicoke.' },
@@ -176,16 +163,13 @@ export const CATEGORY_PAGES = [
 // ---------- General FAQ page ----------
 export const GENERAL_FAQS = [
   FAQ_ID,
-  { q: 'How much does delivery cost?', a: `Standard delivery is $${DELIVERY_FEE} per order. Members pay $${MEMBERSHIP_PRICE} a month for free delivery.` },
   { q: 'Which areas do you deliver to?', a: 'We deliver to Mississauga, Oakville, Milton and Etobicoke.' },
   { q: 'What happens if no one 19+ is home?', a: 'Alcohol can only be handed to an adult 19 or older with valid government photo ID. If no eligible adult is available, the alcohol cannot be left at the door.' },
   { q: 'What can I order?', a: 'Beer, wine, vodka, whisky, tequila, rum, gin, brandy, coolers, mixers, snacks and party supplies.' },
-  { q: 'How does the membership work?', a: `The membership costs $${MEMBERSHIP_PRICE} a month and gives you free delivery on your orders. See the Pricing page for full details.` },
 ];
 
 export const HOME_FAQS = [
   { q: 'Where does Bottle Route deliver?', a: 'We deliver alcohol and convenience items to Mississauga, Oakville, Milton and Etobicoke.' },
-  { q: 'How much is delivery?', a: `Standard delivery is $${DELIVERY_FEE} per order, or free for members who pay $${MEMBERSHIP_PRICE} a month.` },
   FAQ_ID,
   FAQ_MIX,
 ];
@@ -194,9 +178,9 @@ export const HOME_FAQS = [
 export const PAGE_META = {
   '/': {
     title: 'Late Night Alcohol Delivery Mississauga | Bottle Route',
-    description: 'Beer, wine, spirits and snacks delivered late night in Mississauga, Oakville, Milton and Etobicoke. $5.99 delivery, 19+ ID required. Order online now.',
+    description: 'Beer, wine, spirits and snacks delivered late night in Mississauga, Oakville, Milton and Etobicoke. Fast delivery, 19+ ID required. Order online now.',
     h1: 'After Hours Alcohol Delivery',
-    body: 'Bottle Route delivers beer, wine, spirits, mixers and snacks to Mississauga, Oakville, Milton and Etobicoke. Standard delivery is $5.99, or free with a $9.99/month membership. 19+ valid government photo ID required at delivery.',
+    body: 'Bottle Route delivers beer, wine, spirits, mixers and snacks to Mississauga, Oakville, Milton and Etobicoke. 19+ valid government photo ID required at delivery.',
     faqs: HOME_FAQS,
   },
   '/about': {
@@ -212,13 +196,11 @@ export const PAGE_META = {
     breadcrumb: 'Services',
   },
   '/pricing': {
-    title: 'Alcohol Delivery Fees & Membership | Bottle Route',
-    description: 'Standard delivery is $5.99 per order. Members pay $9.99 a month for free delivery. See delivery plans for Mississauga, Oakville, Milton and Etobicoke.',
+    title: 'Alcohol Delivery Pricing & Plans | Bottle Route',
+    description: 'See Bottle Route delivery plans and pricing for Mississauga, Oakville, Milton and Etobicoke. Fast local delivery of beer, wine and spirits, 19+ only.',
     h1: 'Simple Delivery Pricing',
     breadcrumb: 'Pricing',
     faqs: [
-      { q: 'How much is standard delivery?', a: `Standard delivery is $${DELIVERY_FEE} per order.` },
-      { q: 'What does the membership include?', a: `For $${MEMBERSHIP_PRICE} a month, members get free delivery on their orders.` },
       { q: 'Which areas are covered?', a: 'Mississauga, Oakville, Milton and Etobicoke.' },
       FAQ_ID,
     ],
@@ -249,7 +231,7 @@ export const PAGE_META = {
   },
   '/faq': {
     title: 'Alcohol Delivery FAQ: ID, Hours & Fees | Bottle Route',
-    description: 'Answers about alcohol delivery in Ontario with Bottle Route: ID rules, delivery hours, fees, membership, areas and what happens if no one 19+ is home.',
+    description: 'Answers about alcohol delivery in Ontario with Bottle Route: ID rules, delivery hours, areas and what happens if no one 19+ is home.',
     h1: 'Alcohol Delivery Questions and Answers',
     breadcrumb: 'FAQ',
     faqs: GENERAL_FAQS,
@@ -335,7 +317,6 @@ export function buildSchemaForPath(path, phone) {
       serviceType: 'Alcohol delivery',
       provider: { '@id': `${SITE_URL}/#business` },
       areaServed: { '@type': 'Place', name: meta.service.areaName || 'Mississauga, Oakville, Milton and Etobicoke' },
-      offers: { '@type': 'Offer', price: DELIVERY_FEE, priceCurrency: 'CAD', description: 'Standard delivery fee' },
       url: abs(path),
     });
   }

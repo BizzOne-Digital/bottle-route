@@ -15,7 +15,7 @@ export default function Faq() {
           <h1 className="section-title">Alcohol Delivery Questions and Answers</h1>
           <p className="landing__intro">
             Everything you need to know about ordering alcohol for delivery with Bottle Route in Mississauga,
-            Oakville, Milton and Etobicoke: ID rules, fees, membership and delivery areas.
+            Oakville, Milton and Etobicoke: ID rules, ordering and delivery areas.
           </p>
           <CtaButtons location="faq" />
         </div>
