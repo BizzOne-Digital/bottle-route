@@ -46,7 +46,7 @@ export const LANDING_PAGES = {
     description: 'Same-day beer, wine and spirits delivery in Oakville. Fast local delivery, 19+ ID required. Order online or call.',
     h1: 'Alcohol Delivery in Oakville',
     eyebrow: 'Oakville, ON',
-    intro: 'Need wine for a dinner party in Glen Abbey or a case of beer for the backyard in Bronte? Bottle Route offers same-day alcohol delivery across Oakville, bringing beer, wine, spirits and party supplies straight to your door. Our drivers check that the person receiving the order is 19 or older with valid government photo ID.',
+    intro: 'From Bronte to Glen Abbey, Bottle Route brings beer, wine and spirits to your door in Oakville. Need wine for a dinner party in Glen Abbey or a case of beer for the backyard in Bronte? Bottle Route offers same-day alcohol delivery across Oakville, bringing beer, wine, spirits and party supplies straight to your door. Our drivers check that the person receiving the order is 19 or older with valid government photo ID.',
     neighbourhoods: ['Bronte', 'Glen Abbey', 'Downtown Oakville', 'Joshua Creek', 'River Oaks', 'West Oak Trails', 'Clearview'],
     localNote: 'Oakville orders often come from family homes and summer backyard gatherings. For larger party orders, contact us ahead of time so we can make sure everything you need is in stock.',
     guide: { label: 'Same-Day Alcohol Delivery in Oakville', href: '/blog' },
@@ -65,7 +65,7 @@ export const LANDING_PAGES = {
     description: 'Fast beer, wine and liquor delivery in Milton, ON. Fast local delivery, 19+ ID at delivery. Order online or call Bottle Route.',
     h1: 'Alcohol Delivery in Milton',
     eyebrow: 'Milton, ON',
-    intro: 'Milton is growing fast, and getting to the store is not always convenient. Bottle Route delivers beer, wine, liquor, coolers and snacks to homes across Milton, from Old Milton to the newer streets in Hawthorne Village and Willmott. Every delivery requires a 19+ adult with valid government photo ID.',
+    intro: 'From Old Milton to the newer neighbourhoods, we deliver beer, wine and spirits across Milton. Milton is growing fast, and getting to the store is not always convenient. Bottle Route delivers beer, wine, liquor, coolers and snacks to homes across Milton, from Old Milton to the newer streets in Hawthorne Village and Willmott. Every delivery requires a 19+ adult with valid government photo ID.',
     neighbourhoods: ['Old Milton', 'Timberlea', 'Hawthorne Village', 'Willmott', 'Harrison', 'Ford', 'Beaty'],
     localNote: 'Many Milton neighbourhoods are new builds, so please double-check your full street address and unit number before you place your order.',
     guide: { label: 'Alcohol delivery guides', href: '/blog' },
@@ -84,7 +84,7 @@ export const LANDING_PAGES = {
     description: 'Wine, beer and liquor delivered to your door in Etobicoke. Fast local delivery, 19+ ID required. Order online or call Bottle Route.',
     h1: 'Alcohol Delivery in Etobicoke',
     eyebrow: 'Etobicoke, Toronto',
-    intro: 'Bottle Route brings wine, beer, liquor and convenience items to Etobicoke, from lakeside condos in Mimico and Humber Bay to homes in Islington and The Kingsway. Pick a bottle of red for dinner, a case of beer for the game or mixers for a get-together, and we deliver it to your door. The person receiving the order must be 19+ with valid government photo ID.',
+    intro: 'From Mimico to Islington, order wine, beer and spirits for delivery in Etobicoke. Bottle Route brings wine, beer, liquor and convenience items to Etobicoke, from lakeside condos in Mimico and Humber Bay to homes in Islington and The Kingsway. Pick a bottle of red for dinner, a case of beer for the game or mixers for a get-together, and we deliver it to your door. The person receiving the order must be 19+ with valid government photo ID.',
     neighbourhoods: ['Mimico', 'Humber Bay', 'Islington', 'The Kingsway', 'Long Branch', 'New Toronto', 'Rexdale'],
     localNote: 'Wine is one of the most popular orders in Etobicoke. Check our wine selection for reds, whites and sparkling options that pair well with dinner at home.',
     guide: { label: 'Wine Delivery in Etobicoke', href: '/blog' },
@@ -98,7 +98,7 @@ export const LANDING_PAGES = {
   '/beer-delivery': {
     type: 'category',
     category: 'beer',
-    title: 'Beer Delivery Mississauga, Oakville & Milton',
+    title: 'Beer Delivery Mississauga, Oakville & Milton | Bottle Route',
     description: 'Cold beer delivered fast: cases, tall cans and coolers to Mississauga, Oakville, Milton and Etobicoke. 19+ ID required. Order now.',
     h1: 'Beer Delivery',
     eyebrow: 'Cold Beer, Delivered',
@@ -162,6 +162,9 @@ export const CATEGORY_PAGES = [
 
 // ---------- General FAQ page ----------
 export const GENERAL_FAQS = [
+  { q: 'Do you deliver in Etobicoke?', a: 'Yes. We deliver in Mississauga, Oakville, Milton and Etobicoke.' },
+  { q: 'Can I order snacks and mixers with my alcohol?', a: 'Yes. Alcohol, mixers, snacks and convenience items can be delivered together in one order.' },
+  { q: 'Can I track my order?', a: 'Yes. Order tracking is included with every plan.' },
   FAQ_ID,
   { q: 'Which areas do you deliver to?', a: 'We deliver to Mississauga, Oakville, Milton and Etobicoke.' },
   { q: 'What happens if no one 19+ is home?', a: 'Alcohol can only be handed to an adult 19 or older with valid government photo ID. If no eligible adult is available, the alcohol cannot be left at the door.' },

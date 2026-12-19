@@ -1,6 +1,5 @@
 import { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
-import { Instagram, Facebook, Twitter } from 'lucide-react';
 import { settingsApi } from '../../utils/api';
 import { CITY_PAGES, CATEGORY_PAGES } from '../../seo/seoData';
 import { telHref, formatPhone, track } from '../../utils/track';
@@ -26,11 +25,6 @@ export default function Footer() {
               <img src="/logo.png" alt="Bottle Route" style={{ height: 64, width: 'auto', objectFit: 'contain' }} />
             </Link>
             <p className="footer__tagline">Drinks Delivered. Good Times Guaranteed.</p>
-            <div className="footer__social">
-              <a href="#" aria-label="Instagram"><Instagram size={18} /></a>
-              <a href="#" aria-label="Facebook"><Facebook size={18} /></a>
-              <a href="#" aria-label="Twitter"><Twitter size={18} /></a>
-            </div>
           </div>
 
           {/* Quick Links */}

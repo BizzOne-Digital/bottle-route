@@ -28,6 +28,10 @@ export default function Blog() {
         <Reveal className="container">
           <p className="section-eyebrow">Blog</p>
           <h1 className="section-title">NEWS &amp; <span className="text-accent">GUIDES.</span></h1>
+          <p className="blog__intro">
+            Local guides on alcohol delivery, party planning and wine pairing in Mississauga, Oakville, Milton and Etobicoke.
+            Have a question? See our <Link to="/faq">alcohol delivery FAQ</Link> or <Link to="/pricing">delivery pricing</Link>.
+          </p>
         </Reveal>
       </section>
 

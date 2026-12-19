@@ -9,6 +9,8 @@ import { SITE_URL, CITY_PAGES } from '../seo/seoData';
 import { useOrderNowModal } from '../context/OrderNowModalContext';
 import './Blog.css';
 
+const withBrand = (t = '') => `${String(t).replace(/(\s*\|\s*Bottle Route)+\s*$/i, '').trim()} | Bottle Route`;
+
 // Pick the city/category landing pages a post should link to, based on its title/slug.
 function relatedPages(post) {
   const text = `${post.title} ${post.slug}`.toLowerCase();
@@ -81,7 +83,7 @@ export default function BlogPost() {
     <main className="blog">
       <Seo
         path={path}
-        title={`${post.metaTitle || post.title} | Bottle Route`}
+        title={withBrand(post.metaTitle || post.title)}
         description={post.metaDescription || post.excerpt}
         image={post.coverImage && post.coverImage.startsWith('/') ? post.coverImage : undefined}
         schema={schema}
@@ -96,6 +98,7 @@ export default function BlogPost() {
           <h2>Order alcohol delivery near you</h2>
           <ul>
             {relatedPages(post).map((l) => <li key={l.to}><Link to={l.to}>{l.label}</Link></li>)}
+            <li><Link to="/pricing">Delivery pricing</Link></li>
           </ul>
           <button type="button" className="btn btn-accent" onClick={openOrderNowModal}>Order now</button>
         </aside>

@@ -65,7 +65,7 @@ export default function Contact() {
         <Reveal className="container contact-page__hero-content">
           <p className="section-eyebrow">Get In Touch</p>
           <h1 className="section-title">CONTACT BOTTLE ROUTE</h1>
-          <p className="contact-page__sub">Questions, bulk orders, or just want to say hi — we're here.</p>
+          <p className="contact-page__sub">Questions about late night alcohol delivery, bulk orders, or just want to say hi — we're here.</p>
         </Reveal>
       </section>
 
@@ -93,6 +93,13 @@ export default function Contact() {
                 </div>
               ))}
             </div>
+
+            <h2 className="contact-page__info-title contact-page__h2">How to order</h2>
+            <ul className="contact-page__how">
+              <li>Order online through our <a href="/shop">shop</a>.</li>
+              {phoneNumber && <li>Call us at <a href={telHref(phoneNumber)} onClick={() => track('click_to_call', { location: 'contact_how' })}>{formatPhone(phoneNumber)}</a>.</li>}
+              {phoneNumber && <li>Message us on WhatsApp at the same number.</li>}
+            </ul>
 
             <div className="contact-page__age-notice">
               <Shield size={16} />

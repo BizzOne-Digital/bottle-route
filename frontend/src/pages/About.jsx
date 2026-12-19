@@ -31,9 +31,9 @@ export default function About() {
           <p className="section-eyebrow">Our Story</p>
           <h1 className="section-title">BUILT FOR THE<br /><span className="text-accent">NIGHT CROWD.</span></h1>
           <p className="about__hero-sub">
-            Bottle Route was created with one simple idea: getting your favourite drinks
-            delivered reliably and without any hassle. After-hours cravings deserve
-            after-hours solutions.
+            Bottle Route is a local delivery service offering late night alcohol delivery in
+            Mississauga, Oakville, Milton and Etobicoke. We were created with one simple idea:
+            getting your favourite drinks delivered reliably and without any hassle.
           </p>
         </Reveal>
       </section>

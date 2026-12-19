@@ -93,3 +93,7 @@ a.contact-info-card__value:hover { color: var(--br-accent); }
 
 @media (max-width: 900px) { .contact-page__grid { grid-template-columns: 1fr; gap: 3rem; } }
 @media (max-width: 500px) { .contact-form__row { grid-template-columns: 1fr; } }
+
+.contact-page__h2 { margin-top: 2rem; }
+.contact-page__how { display: grid; gap: .4rem; margin: .75rem 0 1.5rem; padding-left: 1.2rem; list-style: disc; color: var(--br-gray-light); }
+.contact-page__how a { color: var(--br-accent); text-decoration: underline; }

@@ -7,15 +7,15 @@ import { useOrderNowModal } from '../context/OrderNowModalContext';
 
 // Placeholder gallery items — replace with real Cloudinary URLs once uploaded
 const GALLERY = [
-  { id: 1, category: 'products', src: 'https://images.unsplash.com/photo-1569529465841-dfecdab7503b?w=600&q=80', alt: 'Premium Whisky' },
-  { id: 2, category: 'products', src: 'https://images.unsplash.com/photo-1518176258769-f227c798150e?w=600&q=80', alt: 'Vodka Selection' },
-  { id: 3, category: 'lifestyle', src: 'https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?w=600&q=80', alt: 'Night Out' },
-  { id: 4, category: 'products', src: 'https://images.unsplash.com/photo-1551538827-9c037cb4f32a?w=600&q=80', alt: 'Tequila' },
-  { id: 5, category: 'delivery', src: 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80', alt: 'Delivery' },
-  { id: 6, category: 'lifestyle', src: 'https://images.unsplash.com/photo-1546171753-97d7676e4602?w=600&q=80', alt: 'Party Vibes' },
-  { id: 7, category: 'products', src: 'https://images.unsplash.com/photo-1600891964092-4316c288032e?w=600&q=80', alt: 'Craft Spirits' },
-  { id: 8, category: 'delivery', src: 'https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?w=600&q=80', alt: 'Fast Delivery' },
-  { id: 9, category: 'lifestyle', src: 'https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=600&q=80', alt: 'Bar Setup' },
+  { id: 1, category: 'products', src: 'https://images.unsplash.com/photo-1569529465841-dfecdab7503b?w=600&q=80', alt: 'Premium whisky bottles ready for delivery' },
+  { id: 2, category: 'products', src: 'https://images.unsplash.com/photo-1518176258769-f227c798150e?w=600&q=80', alt: 'A selection of vodka for home delivery' },
+  { id: 3, category: 'lifestyle', src: 'https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?w=600&q=80', alt: 'Drinks for a night in with friends' },
+  { id: 4, category: 'products', src: 'https://images.unsplash.com/photo-1551538827-9c037cb4f32a?w=600&q=80', alt: 'Tequila bottles delivered to your door' },
+  { id: 5, category: 'delivery', src: 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80', alt: 'A Bottle Route order on its way' },
+  { id: 6, category: 'lifestyle', src: 'https://images.unsplash.com/photo-1546171753-97d7676e4602?w=600&q=80', alt: 'Party drinks delivered for a celebration' },
+  { id: 7, category: 'products', src: 'https://images.unsplash.com/photo-1600891964092-4316c288032e?w=600&q=80', alt: 'Craft spirits from our shop' },
+  { id: 8, category: 'delivery', src: 'https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?w=600&q=80', alt: 'Fast local delivery across Mississauga and nearby' },
+  { id: 9, category: 'lifestyle', src: 'https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=600&q=80', alt: 'A home bar setup with mixers and glasses' },
 ];
 
 const TABS = ['all', 'products', 'lifestyle', 'delivery'];
@@ -44,7 +44,7 @@ export default function Gallery() {
         <div className="container">
           <h2 className="section-title gallery-page__h2">Products, parties and deliveries</h2>
           <p className="gallery-page__intro">
-            Photos of the whisky, vodka, tequila, beer and party setups we deliver across Mississauga, Oakville,
+            A look at the drinks, snacks and deliveries from Bottle Route, serving Mississauga, Oakville,
             Milton and Etobicoke. Like what you see?{' '}
             <button type="button" className="btn btn-accent gallery-page__order" onClick={openOrderNowModal}>Order Now</button>
           </p>
@@ -71,6 +71,7 @@ export default function Gallery() {
                   onClick={() => setLightbox(item)}
                 >
                   <img src={item.src} alt={item.alt} loading="lazy" />
+                  <p className="gallery-page__caption">{item.alt}</p>
                   <div className="gallery-page__item-overlay">
                     <span>{item.alt}</span>
                   </div>

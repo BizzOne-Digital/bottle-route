@@ -39,7 +39,7 @@ export default function Shop() {
         <Reveal className="container">
           <p className="section-eyebrow">Our Selection</p>
           <h1 className="section-title">SHOP ALL PRODUCTS</h1>
-          <p className="shop__sub">Beer, wine, spirits and convenience items delivered in Mississauga, Oakville, Milton & Etobicoke. 19+ ID required.</p>
+          <p className="shop__sub">Shop beer, wine, spirits and convenience items for late night alcohol delivery in Mississauga, Oakville, Milton & Etobicoke. 19+ ID required.</p>
         </Reveal>
       </div>
 

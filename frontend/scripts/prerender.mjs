@@ -136,7 +136,7 @@ for (const p of posts) {
     mainEntityOfPage: `${SITE_URL}${urlPath}`,
   };
   await writeRoute(urlPath, render({
-    title: `${p.metaTitle || p.title} | ${SITE_NAME}`, description, urlPath,
+    title: `${String(p.metaTitle || p.title).replace(/(\s*\|\s*Bottle Route)+\s*$/i, '').trim()} | ${SITE_NAME}`, description, urlPath,
     image: p.coverImage?.startsWith('http') ? p.coverImage : undefined,
     schema, h1: p.title, body: stripHtml(p.content).slice(0, 4000),
   }));
